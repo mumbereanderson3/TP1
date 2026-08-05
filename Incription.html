@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Formulaire d'inscription</title>
+  </head>
+  <body>
+    <h2>Formulaire d'inscription</h2>
+
+    <form>
+      <label>Nom :</label><br/>
+      <input type="text" name="nom" /><br /><br />
+      <label>Prénom :</label><br />
+      <input type="text" name="prenom" placeholder="carte d'identite"/><br /><br />
+
+      <label>Âge :</label><br />
+      <input type="number" name="age" /><br /><br />
+
+      <label>Sexe :</label><br />
+      <input type="radio" name="sexe" value="Masculin" /> Masculin
+      <input type="radio" name="sexe" value="Féminin" /> Féminin <br /><br />
+
+      <label>Date de naissance :</label><br />
+      <input type="date" name="date_naissance" /><br /><br />
+
+      <label>Email :</label><br />
+      <input type="email" name="email" placeholder="Entrer un mail valide">
+      <br><br/>
+
+      <label>Téléphone :</label><br />
+      <input type="tel" name="telephone" placeholder="Votre numero Whatsapp"/><br /><br/>
+
+      <label>Mot de passe :</label><br />
+      <input type="password" name="motdepasse" /><br /><br />
+
+      <label>Pays :</label><br />
+      <select>
+        <option>RDC</option>
+        <option>Rwanda</option>
+        <option selected>Burundi</option>
+        <option>Ouganda</option>
+        <option>Kenya</option>
+      </select>
+
+      <br /><br />
+
+      <label>Langues parlées :</label><br />
+
+      <input type="checkbox" name="langue" value="Français" /> Français<br />
+      <input type="checkbox" name="langue" value="Anglais" /> Anglais<br />
+      <input type="checkbox" name="langue" value="Swahili" /> Swahili<br />
+      <br />
+      <label for="adress">Adresse :</label><br />
+      <textarea id="adress" rows="3"></textarea>
+        <br><br />
+        <button type="submit">Soumettre</button>
+    <button type="reset">Reunitianiser</button>
+    <br><br>
+    </form>
+    <a href="./Login.html">Log in</a>
+  </body>
+</html>
